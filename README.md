@@ -15,5 +15,5 @@ If you have nvm installed run `nvm use`, otherwise the project is using the `lts
 2. Create a `.env` file at the root of the project if you do not have it
 3. Create 2 variables in the `.env` file:
     - `PORT`: port where the server will serve the api
-    - `API_URL`: the uri of the API, ex: `/test-api`. You will call the api to `http://localhost:{PORT}/{API_URL}
+    - `API_URL`: the uri of the API, ex: `/test-api`. You will call the api to `http://localhost:{PORT}/{API_PATH_NAME}`
     - `FILE_PATH`: path of the file where the json response is written. 
